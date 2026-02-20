@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Stock Market Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+<h2>📈 Stock Market Dashboard</h2>
+<div>
+<input type="text" id="symbolInput" placeholder="Enter Symbol (AAPL)">
+<button onclick="loadStock()">Search</button>
+</div>
+</header>
+
+<div class="stock-info" id="stockInfo"></div>
+
+<div class="chart-container">
+<canvas id="stockChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
